@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f4f4f4;
+        line-height: 1.6;
+    }
+
+    header {
+        background-color: #172554;
+        color: white;
+        text-align: center;
+        padding: 30px;
+    }
+
+    nav {
+        background-color: #2563eb;
+        padding: 15px;
+        text-align: center;
+    }
+#about img {
+    display: block;
+    margin: 0 auto;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 15px;
+    }
+
+    section {
+        padding: 25px;
+        margin: 20px;
+        background: white;
+        border-radius: 10px;
+    }
+
+    #projects article {
+        background: #e0e7ff;
+        padding: 15px;
+        margin: 15px 0;
+        border-radius: 8px;
+    }
+
+    footer {
+        background: #172554;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+</style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Devapriyan M J</h1>
+        <p>Information Technology Student | Web Developer</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img src="images/profile.jpeg"
+                 alt="Profile photograph of Devapriyan"
+                 width="150">
+
+            <p>
+                Hello! I am Devapriyan, an Information Technology
+                student interested in web development and technology.
+                I enjoy learning new programming languages and
+                developing creative projects.
+            </p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>C Programming</li>
+                <li>C++</li>
+                <li>Python</li>
+            </ul>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <article>
+                <h3>Smart Waste Collection System</h3>
+                <p>A project designed to improve waste
+                collection and segregation.</p>
+            </article>
+
+            <article>
+                <h3>Smart Mailbox Notification System</h3>
+                <p>A smart system that provides notifications
+                when new mail is detected.</p>
+            </article>
+
+            <article>
+                <h3>Personal Portfolio Website</h3>
+                <p>A personal website showcasing my skills,
+                projects and achievements.</p>
+            </article>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name"
+                       placeholder="Devapriyan M J">
+
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email"
+                       placeholder="devapriyanmj@gmail.com">
+
+                <br><br>
+
+                <label for="message">Message:</label>
+                <textarea id="message"
+                          placeholder="Enter your message"></textarea>
+
+                <br><br>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Devapriyan M J. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
